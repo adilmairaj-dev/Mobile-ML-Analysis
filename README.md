@@ -60,7 +60,7 @@ Mobile-ML-Analysis/
 | **Q7** | Models with highest discount amount & % off | **#1 Motorola `Razr`** (**₹75,000 off, 50.0%**), **#2 Motorola `Razr 5G`** (₹60,000 off, 40.0%), **#3 ASUS `ROG`** (₹57,500 off, 68.5%). |
 | **Q8** | Best Memory & Storage balance (price vs. rating) | **#1 `3GB / 128GB`** (Balance Score **80.03**; 4.56★, ₹45,768), **#2 `2GB / 64GB`** (76.34), **#3 `2GB / 128GB`** (75.51). High-volume mid-range leaders: `4GB / 128GB` (72.97, n=142) & `4GB / 64GB` (72.62, n=566). |
 | **Q9** | Top 10 best value-for-money mobile models | **#1 ASUS `ROG (8/128GB)`** (**65.88/100**), **#2 vivo `V20 2021 (12/256GB)`** (64.29), **#3 OPPO `F11 Pro (6/128GB)`** (64.13). |
-| **Q10** | Factors determining a `"Good Product"` | Using `Rating ≥ 4.3` (**1,724 / 2,929 = 58.9%**): excluding **Rating** itself (r = +0.753, ρ = +0.862), **Storage** (ρ = +0.450, +77% higher mean), **Price** (ρ = +0.411/+0.404, ~+72% higher mean), and **Memory** (r = +0.246, ρ = +0.318) have the strongest relationships; **Discount** (r = +0.111) and **Discount %** (r = +0.101) are weakest. |
+| **Q10** | Factors determining a `"Good Product"` | Using `Rating ≥ 4.3` (**1,724 / 2,929 = 58.9%**): excluding **Rating** itself (r = +0.753, ρ = +0.862), **Storage** (ρ = +0.444, +77% higher mean), **Price** (ρ = +0.411/+0.404, ~+72% higher mean), and **Memory** (r = +0.246, ρ = +0.318) have the strongest relationships; **Discount** (r = +0.111) and **Discount %** (r = +0.101) are weakest. |
 
 ---
 
