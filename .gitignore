@@ -1,0 +1,6 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated local text report (re-created by running analysis/analysis.py)
+analysis/analysis_report.txt
