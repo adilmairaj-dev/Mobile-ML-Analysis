@@ -14,7 +14,7 @@ Mobile-ML-Analysis/
 │   └── MOBILE 10 QUESTIONS.pdf                   # Assignment questions (Section 2: Mobile Sales Dataset)
 ├── analysis/
 │   ├── analysis.py                               # Cleans data, runs checks & answers all 10 questions
-│   └── analysis_report.txt                       # Saved text report of all printed results
+│
 ├── visualization/
 │   ├── generate.py                               # Generates all 10 charts using Seaborn & Matplotlib
 │   ├── q01_brand_model_counts.png
